@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Kuis Oil & Gas</title>
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app">
+    <header>
+      <h1>🔥 Kuis Oil &amp; Gas</h1>
+      <p class="subtitle">120 soal pilihan ganda • 3 tingkat kesulitan (Dasar, Menengah, Lanjutan) • lengkap dengan hint &amp; pembahasan</p>
+    </header>
+
+    <main id="quiz-screen">
+      <div class="progress">
+        <span id="question-number">Soal 1 / 120</span>
+        <div class="progress-bar">
+          <div id="progress-fill"></div>
+        </div>
+      </div>
+
+      <div class="nav-toggle-wrap">
+        <button id="nav-toggle-btn" class="btn outline">📋 Daftar Soal (<span id="answered-count">0</span>/120 terjawab)</button>
+      </div>
+
+      <div id="nav-panel" class="nav-panel hidden">
+        <div class="nav-legend">
+          <span><i class="dot dot-current"></i> Sedang dibuka</span>
+          <span><i class="dot dot-correct"></i> Benar</span>
+          <span><i class="dot dot-wrong"></i> Salah</span>
+          <span><i class="dot dot-unanswered"></i> Belum dijawab</span>
+        </div>
+        <div id="nav-grid" class="nav-grid"></div>
+      </div>
+
+      <div class="badges">
+        <span id="level-badge" class="badge badge-level"></span>
+        <span id="type-badge" class="badge badge-type"></span>
+      </div>
+
+      <h2 id="question-text"></h2>
+
+      <div class="hint-section">
+        <button id="hint-btn" class="btn outline">💡 Tampilkan Hint</button>
+        <div id="hint-box" class="hint-box hidden"></div>
+      </div>
+
+      <div id="options"></div>
+
+      <div id="feedback" class="feedback hidden"></div>
+
+      <div class="actions">
+        <button id="prev-btn" class="btn outline">⬅ Sebelumnya</button>
+        <button id="next-btn" class="btn outline">Berikutnya ➡</button>
+        <button id="finish-btn" class="btn primary">🏁 Lihat Hasil</button>
+      </div>
+    </main>
+
+    <main id="result-screen" class="hidden">
+      <h2>🏁 Hasil Kuis</h2>
+      <p id="score-text" class="score-text"></p>
+      <div id="review-list" class="review-list"></div>
+      <button id="restart-btn" class="btn primary">Coba Lagi</button>
+    </main>
+  </div>
+
+  <script src="quiz-data.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
